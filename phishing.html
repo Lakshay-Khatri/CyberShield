@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Phishing Awareness</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="shield-icon">🛡️</span>
+            <span class="brand-name">CyberShield</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tips.html">Safety Tips</a></li>
+            <li><a href="password-checker.html">Password Checker</a></li>
+            <li><a href="password-generator.html">Password Generator</a></li>
+            <li><a href="phishing.html" class="active">Phishing Awareness</a></li>
+            <li><a href="contact.html">About</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="hero-badge">🎣 Stay Alert</div>
+        <h1 class="page-title">Phishing <span class="highlight">Awareness</span></h1>
+        <p class="page-subtitle">
+            Phishing is the #1 cause of data breaches worldwide. Learn how
+            to recognize and avoid these attacks before they catch you.
+        </p>
+    </section>
+
+    <!-- ===== WHAT IS PHISHING ===== -->
+    <section class="phishing-intro">
+        <div class="intro-container">
+            <div class="intro-text">
+                <h2 class="section-title" style="text-align:left;">
+                    What is Phishing?
+                </h2>
+                <p>
+                    Phishing is a cyberattack where criminals disguise themselves
+                    as trusted organizations — like your bank, Google, or Amazon —
+                    to trick you into revealing passwords, credit card numbers,
+                    or personal information.
+                </p>
+                <p>
+                    The name comes from "fishing" — attackers cast a wide net
+                    hoping someone takes the bait. And it works: over
+                    <strong style="color: var(--accent-green);">3.4 billion
+                    phishing emails</strong> are sent every single day.
+                </p>
+            </div>
+            <div class="intro-stats">
+                <div class="phish-stat">
+                    <span class="phish-stat-num">83%</span>
+                    <span class="phish-stat-label">
+                        of organizations experienced phishing in 2023
+                    </span>
+                </div>
+                <div class="phish-stat">
+                    <span class="phish-stat-num">$17,700</span>
+                    <span class="phish-stat-label">
+                        lost per minute due to phishing attacks
+                    </span>
+                </div>
+                <div class="phish-stat">
+                    <span class="phish-stat-num">30 sec</span>
+                    <span class="phish-stat-label">
+                        is all it takes to fall for a phishing attack
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TYPES OF PHISHING ===== -->
+    <section class="phishing-types">
+        <div class="types-container">
+            <h2 class="section-title">Types of Phishing Attacks</h2>
+            <div class="types-grid">
+
+                <div class="type-card">
+                    <div class="type-icon">📧</div>
+                    <h3>Email Phishing</h3>
+                    <p>
+                        Mass emails pretending to be from banks, Netflix, Amazon,
+                        or government agencies. They create urgency — "Your account
+                        will be suspended!" — to make you click without thinking.
+                    </p>
+                    <div class="type-danger danger-high">
+                        🔴 Most Common
+                    </div>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">🎯</div>
+                    <h3>Spear Phishing</h3>
+                    <p>
+                        Targeted attacks using your personal details — your name,
+                        employer, or recent activities — to seem highly convincing.
+                        These are crafted specifically for YOU.
+                    </p>
+                    <div class="type-danger danger-high">
+                        🔴 Very Dangerous
+                    </div>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">📱</div>
+                    <h3>Smishing (SMS)</h3>
+                    <p>
+                        Fake text messages claiming to be from delivery companies,
+                        banks, or government services. "Your package is held —
+                        click here to pay £1.50 fee."
+                    </p>
+                    <div class="type-danger danger-medium">
+                        🟠 Growing Threat
+                    </div>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">📞</div>
+                    <h3>Vishing (Voice)</h3>
+                    <p>
+                        Phone calls from "bank fraud teams" or "tech support"
+                        asking you to confirm details or install remote access
+                        software. AI can now clone voices too.
+                    </p>
+                    <div class="type-danger danger-medium">
+                        🟠 AI-Powered Risk
+                    </div>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">🌐</div>
+                    <h3>Clone Phishing</h3>
+                    <p>
+                        Attackers copy a real email you received and resend it
+                        with malicious links replacing the originals. It looks
+                        identical to something you already trusted.
+                    </p>
+                    <div class="type-danger danger-high">
+                        🔴 Hard to Spot
+                    </div>
+                </div>
+
+                <div class="type-card">
+                    <div class="type-icon">🐋</div>
+                    <h3>Whaling</h3>
+                    <p>
+                        Spear phishing aimed at CEOs, directors, and executives.
+                        One successful attack can compromise an entire company.
+                        Losses can be in the millions.
+                    </p>
+                    <div class="type-danger danger-high">
+                        🔴 High Value Target
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RED FLAGS SECTION ===== -->
+    <section class="red-flags-section">
+        <div class="flags-container">
+            <h2 class="section-title">🚩 Red Flags to Watch For</h2>
+            <div class="flags-grid">
+
+                <div class="flag-item">
+                    <span class="flag-icon">⚡</span>
+                    <div>
+                        <h4>Urgency & Pressure</h4>
+                        <p>"Act NOW or your account will be closed in 24 hours!"
+                        Urgency stops you thinking clearly. Legitimate companies
+                        give you time.</p>
+                    </div>
+                </div>
+
+                <div class="flag-item">
+                    <span class="flag-icon">🔗</span>
+                    <div>
+                        <h4>Suspicious Links</h4>
+                        <p>Hover over links before clicking.
+                        <code>paypa1.com</code> is NOT <code>paypal.com</code>.
+                        One character difference = totally different site.</p>
+                    </div>
+                </div>
+
+                <div class="flag-item">
+                    <span class="flag-icon">✍️</span>
+                    <div>
+                        <h4>Poor Grammar & Spelling</h4>
+                        <p>Many phishing emails contain spelling mistakes or
+                        awkward phrasing. Real companies proofread their
+                        communications carefully.</p>
+                    </div>
+                </div>
+
+                <div class="flag-item">
+                    <span class="flag-icon">📎</span>
+                    <div>
+                        <h4>Unexpected Attachments</h4>
+                        <p>Never open attachments you weren't expecting —
+                        especially .exe, .zip, or .doc files. Even PDFs
+                        can contain malware.</p>
+                    </div>
+                </div>
+
+                <div class="flag-item">
+                    <span class="flag-icon">🏦</span>
+                    <div>
+                        <h4>Requests for Personal Info</h4>
+                        <p>Your bank will NEVER ask for your full password,
+                        PIN, or card number via email. If they do — it's
+                        a scam. Call the bank directly.</p>
+                    </div>
+                </div>
+
+                <div class="flag-item">
+                    <span class="flag-icon">📮</span>
+                    <div>
+                        <h4>Mismatched Email Address</h4>
+                        <p>The display name says "Amazon" but the actual email
+                        is <code>support@amaz0n-help.ru</code>? That's phishing.
+                        Always check the actual sender address.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INTERACTIVE QUIZ ===== -->
+    <section class="quiz-section">
+        <div class="quiz-container">
+            <h2 class="section-title">🧠 Test Your Phishing IQ</h2>
+            <p class="quiz-intro">
+                Read each scenario and decide — real or phishing?
+                See how many you can get right!
+            </p>
+
+            <div class="quiz-card" id="quizCard">
+
+                <!-- PROGRESS BAR -->
+                <div class="quiz-progress">
+                    <div class="quiz-progress-bar">
+                        <div class="quiz-progress-fill"
+                             id="quizProgressFill">
+                        </div>
+                    </div>
+                    <span class="quiz-counter" id="quizCounter">
+                        Question 1 of 6
+                    </span>
+                </div>
+
+                <!-- QUESTION AREA -->
+                <div class="question-area" id="questionArea">
+                    <div class="question-scenario" id="questionScenario">
+                    </div>
+                    <div class="question-text" id="questionText"></div>
+                </div>
+
+                <!-- ANSWER BUTTONS -->
+                <div class="quiz-buttons" id="quizButtons">
+                    <button class="quiz-btn phish-btn"
+                            onclick="answerQuiz(true)">
+                        🎣 This is Phishing
+                    </button>
+                    <button class="quiz-btn legit-btn"
+                            onclick="answerQuiz(false)">
+                        ✅ This is Legitimate
+                    </button>
+                </div>
+
+                <!-- FEEDBACK AREA -->
+                <div class="quiz-feedback" id="quizFeedback"></div>
+
+                <!-- NEXT BUTTON -->
+                <button class="btn btn-primary quiz-next-btn"
+                        id="nextBtn"
+                        style="display:none;"
+                        onclick="nextQuestion()">
+                    Next Question →
+                </button>
+
+            </div>
+
+            <!-- RESULTS CARD -->
+            <div class="quiz-results" id="quizResults" style="display:none;">
+                <div class="results-icon" id="resultsIcon">🎉</div>
+                <h3 class="results-title" id="resultsTitle"></h3>
+                <p class="results-score" id="resultsScore"></p>
+                <p class="results-message" id="resultsMessage"></p>
+                <button class="btn btn-primary"
+                        onclick="restartQuiz()">
+                    🔄 Try Again
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Stay One Step Ahead</h2>
+            <p>
+                Knowledge is your best defense.
+                Share this page with someone who needs it.
+            </p>
+            <a href="tips.html" class="btn btn-primary">
+                Read All Safety Tips →
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>🛡️ CyberShield &mdash; Built for awareness, not profit.</p>
+        <p class="footer-sub">Stay safe. Stay smart. Stay protected.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/phishing.js"></script>
+</body>
+</html>
